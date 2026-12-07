@@ -2,7 +2,9 @@
 type: Architecture
 description: Structure and data flow of serp-open-articles.user.js.
 tags: [userscript, architecture]
-generated:\n  by: claude-code\n  at: 2026-12-07
+generated:
+  by: claude-code
+  at: 2026-12-07
 ---
 
 # Architecture

@@ -2,7 +2,9 @@
 type: Reference
 description: Offline commands for checking the userscript.
 tags: [userscript, commands]
-generated:\n  by: claude-code\n  at: 2026-12-07
+generated:
+  by: claude-code
+  at: 2026-12-07
 ---
 
 # Commands
