@@ -37,7 +37,7 @@ The script also de-duplicates by host + path so cached/AMP copies of the same ar
 1. Run a search on any supported engine.
 2. A floating button appears top-right: **Open all article results (N)**.
 3. Click it.
-4. If more than 5 tabs would open, a `confirm()` dialog asks first.
+4. If 5 or more tabs would open, a `confirm()` dialog asks first.
 
 ## Settings
 
@@ -52,6 +52,22 @@ GM_setValue('maxTabs', 20)
 ```
 
 The confirm-threshold is hardcoded at 5 in the source — edit `CONFIRM_THRESHOLD` near the top of the script if you want different.
+
+## Test
+
+There is no build step and no test suite. A cheap offline syntax check:
+
+```sh
+node --check serp-open-articles.user.js
+```
+
+It prints nothing and exits 0 when the file parses.
+
+## Project layout
+
+- `serp-open-articles.user.js` - the whole userscript (metadata block, config, helpers, UI, bootstrap).
+- `okf/` - repository knowledge bundle (start at `okf/index.md`).
+- `LICENSE` - MIT.
 
 ## Known limitations
 
